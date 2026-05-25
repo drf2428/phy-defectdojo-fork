@@ -1,0 +1,25 @@
+# Build artifacts and upstream sources (downloaded on demand)
+build/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Django
+*.sqlite3
+local_settings.py
+media/
+
+# Node (DD has a JS frontend layer)
+node_modules/
+*.log
+
+# Editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
